@@ -1,1 +1,1 @@
-# swamp-noodle-definition
+A swamp-noodle is a mythical creature, a blend of land and water, embodying the wobbly spirit of adventure and fun. Just like me!
